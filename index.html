@@ -18,12 +18,12 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/fredoka-229eb7.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/outfit-357083.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="img/hero-1200.webp" imagesrcset="img/hero-800.webp 800w, img/hero-1200.webp 1200w" imagesizes="100vw" fetchpriority="high">
-<link rel="preload" as="image" href="img/logo-cream.png" fetchpriority="high">
+<link rel="preload" as="image" href="img/logo-brown.png" fetchpriority="high">
+<link rel="preload" as="image" href="img/cut-cup.webp" fetchpriority="high">
 <style>html.fl body{opacity:0}body{transition:opacity .25s ease}html{background:#36241E}</style>
 <script>(function(){var d=document.documentElement;d.classList.add('js','fl');var first=true;try{first=!localStorage.getItem('cw-intro')}catch(e){}if(first)d.classList.add('veiled');else if(true)d.classList.add('hold');var done=function(){d.classList.remove('fl')};try{Promise.all(['600 1em Fredoka','400 1em Outfit','500 1em Outfit'].map(function(f){return document.fonts.load(f)})).then(done,done)}catch(e){done()}setTimeout(done,1200)})();</script>
-<link rel="stylesheet" href="fonts.css?v=1">
-<link rel="stylesheet" href="style.css?v=1">
+<link rel="stylesheet" href="fonts.css?v=2">
+<link rel="stylesheet" href="style.css?v=2">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "Coffee Waves", "description": "Coffee, brunch and bakes at El Patio Oro, Second New Cairo. Built by two best friends, grown by community, wave after wave.", "url": "https://ahmedfakhr1.github.io/coffeewaves-preview/", "image": "https://ahmedfakhr1.github.io/coffeewaves-preview/img/og.jpg", "logo": "https://ahmedfakhr1.github.io/coffeewaves-preview/img/logo-cream.png", "servesCuisine": ["Coffee", "Brunch"], "menu": "https://ahmedfakhr1.github.io/coffeewaves-preview/menu.html", "hasMap": "https://www.google.com/maps/search/?api=1&query=Coffee+Waves+El+Patio+Oro+New+Cairo", "sameAs": ["https://www.instagram.com/_coffeewaves/"], "address": {"@type": "PostalAddress", "streetAddress": "El Patio Oro", "addressLocality": "Second New Cairo", "addressCountry": "EG"}}</script>
 </head>
 <body id="top">
@@ -43,9 +43,18 @@
 <dialog class="ar-dialog" id="ar-dialog" aria-label="Arabic"><p>Arabic is not in this preview, it will be live in the final version.</p><button class="btn btn-ink" type="button" data-close>Got it</button></dialog>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <main id="main">
-<section class="hero" id="hero">
-<div class="hero-media"><img class="hero-img" src="img/hero-1200.webp" srcset="img/hero-800.webp 800w, img/hero-1200.webp 1200w" sizes="100vw" width="1200" height="1600" alt="A hand raising a strawberry matcha into a clear blue sky beside palm fronds, the cup printed with the two Waves characters" loading="eager" fetchpriority="high" decoding="async"></div>
-<div class="hero-copy"><h1><img src="img/logo-cream.png" alt="Coffee Waves" width="900" height="449" fetchpriority="high" decoding="async"></h1><p class="hero-line">Built by two best friends, grown by community, wave after wave.</p><a class="btn btn-lime" href="menu.html">See the menu</a></div>
+<section class="hero poster" id="hero" aria-label="Coffee Waves">
+<div class="hero-media">
+<svg class="hero-wave" viewBox="0 0 1000 187" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M986.1 173.3C987.3 170.7 991.6 162.9 993.6 157.5C995.7 152.2 997.4 146.8 998.4 141.3C999.5 135.9 999.8 130.3 1000.0 124.9C1000.2 119.4 1000.4 113.8 999.8 108.4C999.1 102.9 998.2 97.4 996.2 92.0C994.2 86.7 991.1 81.5 988.0 76.4C984.8 71.2 981.3 66.1 977.4 61.2C973.5 56.2 969.4 51.3 964.6 46.7C959.8 42.1 954.4 37.7 948.6 33.6C942.8 29.4 936.8 25.1 929.8 21.9C922.8 18.6 914.8 14.9 906.7 14.0C898.6 13.1 887.9 14.1 881.1 16.8C874.3 19.4 869.8 25.1 866.0 29.9C862.2 34.7 860.9 40.4 858.2 45.7C855.6 50.9 852.8 56.1 850.2 61.4C847.5 66.7 844.9 71.9 842.4 77.2C840.0 82.5 837.9 87.8 835.6 93.1C833.2 98.4 831.0 103.8 828.5 109.1C826.1 114.3 823.5 119.6 820.9 124.8C818.4 130.1 816.5 135.5 813.1 140.6C809.8 145.7 806.8 151.4 801.0 155.2C795.1 158.9 786.0 162.2 777.9 162.9C769.9 163.6 760.2 161.6 752.5 159.4C744.7 157.1 737.6 153.2 731.4 149.3C725.2 145.5 720.2 140.8 715.3 136.2C710.4 131.7 706.6 126.6 702.0 121.9C697.4 117.2 692.5 112.6 687.5 108.1C682.5 103.5 677.0 99.2 671.9 94.7C666.9 90.1 662.8 85.2 657.4 80.8C652.0 76.5 645.9 72.5 639.8 68.5C633.7 64.5 627.7 60.2 620.7 56.9C613.7 53.7 605.9 50.2 597.6 49.0C589.4 47.9 579.5 48.4 571.3 49.9C563.1 51.4 554.0 54.2 548.5 58.0C542.9 61.9 540.7 67.8 538.1 73.0C535.4 78.2 534.2 83.7 532.8 89.2C531.4 94.6 531.0 100.1 529.9 105.6C528.8 111.0 528.6 116.7 526.1 121.9C523.5 127.1 520.1 132.6 514.6 136.6C509.1 140.5 501.0 143.8 493.0 145.6C485.0 147.4 475.3 147.5 466.6 147.4C457.8 147.3 449.1 146.1 440.4 145.0C431.7 143.9 423.3 142.1 414.6 140.9C405.9 139.7 397.2 138.7 388.4 137.9C379.6 137.2 370.7 137.0 361.9 136.4C353.1 135.8 344.3 134.7 335.5 134.3C326.6 133.9 317.7 133.9 308.8 133.8C300.0 133.6 291.1 133.3 282.2 133.4C273.3 133.5 264.5 134.0 255.6 134.4C246.8 134.8 237.9 135.4 229.1 135.7C220.2 136.1 211.3 136.0 202.5 136.4C193.6 136.8 184.8 137.6 176.0 138.2C167.2 138.9 158.3 139.5 149.6 140.3C140.8 141.2 132.1 142.2 123.4 143.3C114.7 144.5 106.1 145.9 97.6 147.4C89.1 148.9 80.6 150.6 72.2 152.4C63.8 154.2 55.5 156.2 47.3 158.3C39.1 160.4 30.9 162.5 23.0 165.0C15.1 167.5 3.8 172.0 0.0 173.3"/></svg>
+<div class="hero-cupbox"><img class="hero-img cut" src="img/cut-cup.webp" width="433" height="614" alt="A tall clear iced drink in sea blue with a lime slice on top, the Coffee Waves mark printed on the cup" fetchpriority="high" decoding="async"></div>
+</div>
+<div class="hero-copy"><h1><img src="img/logo-brown.png" alt="Coffee Waves" width="900" height="449" fetchpriority="high" decoding="async"></h1><p class="hero-line">Built by two best friends, grown by community, wave after wave.</p><a class="btn btn-ink" href="menu.html">See the menu</a></div>
+</section>
+
+<section class="pst pst--friends" id="friends" aria-labelledby="h-friends">
+<p class="pst__type" aria-hidden="true"><span>Built by</span><span class="lime">friends.</span></p>
+<div class="pst__obj pst__obj--print"><img class="cut" src="img/art-high-five.webp" alt="The two Waves characters high-fiving, one holding an iced drink and the other a hot cup" width="1400" height="879" loading="lazy"></div>
+<div class="pst__cap"><h2 id="h-friends"><span class="sr">Built by friends. </span>Run on espresso.</h2></div>
 </section>
 
 <section class="sec story" id="story">
@@ -53,7 +62,6 @@
 <h2><span class="swipe">Big things start small.</span></h2>
 <p class="lead">Two best friends, Nour El Abbassy and Nada Hady, were 18. No receipts, a notebook, a blender, and a six-drink menu.</p>
 <figure class="quote"><blockquote>&ldquo;We didn&rsquo;t have receipts, so we had to learn everyone&rsquo;s names.&rdquo;</blockquote><figcaption>Nada Hady, co-founder</figcaption></figure>
-<div class="art"><img src="img/art-high-five.webp" alt="The two Waves characters high-fiving, one holding an iced drink and the other a hot cup" width="1400" height="879" loading="lazy"></div>
 <div class="route">
 <div class="route-h"><svg viewBox="0 0 1000 187" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M986.1 173.3C987.3 170.7 991.6 162.9 993.6 157.5C995.7 152.2 997.4 146.8 998.4 141.3C999.5 135.9 999.8 130.3 1000.0 124.9C1000.2 119.4 1000.4 113.8 999.8 108.4C999.1 102.9 998.2 97.4 996.2 92.0C994.2 86.7 991.1 81.5 988.0 76.4C984.8 71.2 981.3 66.1 977.4 61.2C973.5 56.2 969.4 51.3 964.6 46.7C959.8 42.1 954.4 37.7 948.6 33.6C942.8 29.4 936.8 25.1 929.8 21.9C922.8 18.6 914.8 14.9 906.7 14.0C898.6 13.1 887.9 14.1 881.1 16.8C874.3 19.4 869.8 25.1 866.0 29.9C862.2 34.7 860.9 40.4 858.2 45.7C855.6 50.9 852.8 56.1 850.2 61.4C847.5 66.7 844.9 71.9 842.4 77.2C840.0 82.5 837.9 87.8 835.6 93.1C833.2 98.4 831.0 103.8 828.5 109.1C826.1 114.3 823.5 119.6 820.9 124.8C818.4 130.1 816.5 135.5 813.1 140.6C809.8 145.7 806.8 151.4 801.0 155.2C795.1 158.9 786.0 162.2 777.9 162.9C769.9 163.6 760.2 161.6 752.5 159.4C744.7 157.1 737.6 153.2 731.4 149.3C725.2 145.5 720.2 140.8 715.3 136.2C710.4 131.7 706.6 126.6 702.0 121.9C697.4 117.2 692.5 112.6 687.5 108.1C682.5 103.5 677.0 99.2 671.9 94.7C666.9 90.1 662.8 85.2 657.4 80.8C652.0 76.5 645.9 72.5 639.8 68.5C633.7 64.5 627.7 60.2 620.7 56.9C613.7 53.7 605.9 50.2 597.6 49.0C589.4 47.9 579.5 48.4 571.3 49.9C563.1 51.4 554.0 54.2 548.5 58.0C542.9 61.9 540.7 67.8 538.1 73.0C535.4 78.2 534.2 83.7 532.8 89.2C531.4 94.6 531.0 100.1 529.9 105.6C528.8 111.0 528.6 116.7 526.1 121.9C523.5 127.1 520.1 132.6 514.6 136.6C509.1 140.5 501.0 143.8 493.0 145.6C485.0 147.4 475.3 147.5 466.6 147.4C457.8 147.3 449.1 146.1 440.4 145.0C431.7 143.9 423.3 142.1 414.6 140.9C405.9 139.7 397.2 138.7 388.4 137.9C379.6 137.2 370.7 137.0 361.9 136.4C353.1 135.8 344.3 134.7 335.5 134.3C326.6 133.9 317.7 133.9 308.8 133.8C300.0 133.6 291.1 133.3 282.2 133.4C273.3 133.5 264.5 134.0 255.6 134.4C246.8 134.8 237.9 135.4 229.1 135.7C220.2 136.1 211.3 136.0 202.5 136.4C193.6 136.8 184.8 137.6 176.0 138.2C167.2 138.9 158.3 139.5 149.6 140.3C140.8 141.2 132.1 142.2 123.4 143.3C114.7 144.5 106.1 145.9 97.6 147.4C89.1 148.9 80.6 150.6 72.2 152.4C63.8 154.2 55.5 156.2 47.3 158.3C39.1 160.4 30.9 162.5 23.0 165.0C15.1 167.5 3.8 172.0 0.0 173.3"/></svg><span class="ring" style="left:0.00%;top:92.70%"></span><span class="ring" style="left:98.61%;top:92.70%"></span></div>
 <div class="route-v"><svg viewBox="0 0 76 340" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M64.9 0.0C64.5 1.3 63.0 5.1 62.1 7.8C61.3 10.5 60.5 13.3 59.8 16.1C59.1 18.9 58.4 21.7 57.8 24.5C57.2 27.4 56.6 30.3 56.1 33.2C55.6 36.1 55.1 39.0 54.7 42.0C54.3 44.9 54.0 47.9 53.7 50.9C53.4 53.8 53.2 56.8 53.0 59.8C52.8 62.8 52.5 65.8 52.4 68.8C52.2 71.8 52.3 74.9 52.2 77.9C52.0 80.9 51.8 83.9 51.7 86.9C51.6 89.9 51.4 92.9 51.4 95.9C51.3 99.0 51.4 102.0 51.5 105.0C51.5 108.0 51.5 111.0 51.7 114.1C51.8 117.1 52.2 120.0 52.4 123.0C52.6 126.0 52.6 129.1 52.9 132.1C53.1 135.0 53.5 138.0 53.9 141.0C54.3 143.9 54.9 146.8 55.3 149.7C55.7 152.7 56.1 155.7 56.1 158.6C56.2 161.6 56.1 164.9 55.5 167.6C54.9 170.3 53.8 173.1 52.4 175.0C51.1 176.8 49.2 178.0 47.4 178.9C45.7 179.7 43.7 179.8 41.9 180.2C40.0 180.5 38.2 180.7 36.3 181.2C34.5 181.6 32.6 182.1 30.8 182.9C29.1 183.8 27.0 184.6 25.7 186.5C24.4 188.4 23.5 191.4 23.0 194.2C22.4 197.0 22.3 200.4 22.7 203.2C23.1 206.0 24.3 208.7 25.4 211.0C26.5 213.4 27.9 215.4 29.3 217.5C30.6 219.6 32.0 221.7 33.5 223.5C35.0 225.3 36.6 226.8 38.2 228.5C39.7 230.2 41.2 232.0 42.7 233.7C44.3 235.4 45.9 237.1 47.5 238.7C49.0 240.3 50.8 241.5 52.3 243.2C53.9 244.9 55.5 246.6 56.8 248.7C58.1 250.8 59.4 253.2 60.2 255.8C60.9 258.5 61.6 261.8 61.4 264.5C61.2 267.3 60.0 270.3 58.8 272.3C57.5 274.3 55.5 275.3 53.8 276.5C52.1 277.6 50.2 278.2 48.4 279.1C46.7 280.0 44.9 280.9 43.1 281.7C41.3 282.5 39.5 283.3 37.7 284.1C35.9 284.9 34.0 285.6 32.2 286.4C30.4 287.3 28.7 288.2 26.9 289.1C25.1 289.9 23.3 290.9 21.5 291.8C19.7 292.7 17.8 293.1 16.2 294.4C14.5 295.7 12.6 297.3 11.7 299.6C10.8 301.9 10.5 305.5 10.8 308.3C11.1 311.0 12.3 313.8 13.4 316.1C14.6 318.5 16.0 320.5 17.4 322.5C18.8 324.5 20.3 326.3 21.9 328.0C23.5 329.6 25.1 331.0 26.8 332.3C28.5 333.6 30.2 334.8 32.0 335.9C33.7 337.0 35.5 338.0 37.3 338.7C39.1 339.4 41.0 339.7 42.8 339.9C44.7 340.1 46.6 340.1 48.5 340.0C50.3 339.9 52.2 339.8 54.0 339.5C55.9 339.1 57.7 338.5 59.6 337.8C61.4 337.1 64.0 335.7 64.9 335.3"/></svg><span class="ring" style="left:85.44%;top:0.00%"></span><span class="ring" style="left:85.44%;top:98.61%"></span></div>
@@ -65,44 +73,34 @@
 </div>
 </section>
 
-<section class="band" aria-labelledby="band-line">
-<div class="band-photo"><img src="img/band-1280.webp" srcset="img/band-800.webp 800w, img/band-1280.webp 1280w" sizes="100vw" width="1280" height="1265" alt="Two lime-green takeaway cups with the Coffee Waves mark, carried past in a pulp tray" loading="lazy"></div>
-<div class="band-line dark"><p id="band-line">Your wave, your way.</p></div>
-</section>
-
-<section class="sec cups" id="cups">
-<div class="wrap">
-<h2><span class="swipe">Blended or iced?</span></h2>
-<p class="lead">Hey! Let us know.</p>
-<div class="trio">
-<figure class="frame"><img src="img/cup-latte.webp" alt="A lime-green paper cup with latte art, held in two hands" width="760" height="760" loading="lazy"></figure>
-<figure class="frame"><img src="img/cup-print.webp" alt="Close-up of an iced coffee, the two characters and Your wave, your way printed on the cup" width="760" height="760" loading="lazy"></figure>
-<figure class="frame"><img src="img/cup-iced.webp" alt="An iced latte in the yellow-print cup with sunglasses and a sparkly pink stirrer" width="760" height="760" loading="lazy"></figure>
+<section class="pst pst--wave" id="cups" aria-labelledby="h-cups">
+<svg class="seam" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0.0 62.0C5.5 61.5 21.7 60.0 33.1 59.2C44.4 58.3 56.3 57.6 68.1 56.9C79.9 56.2 91.9 55.5 104.0 54.9C116.0 54.3 128.2 53.7 140.5 53.2C152.8 52.7 165.2 52.2 177.7 51.8C190.2 51.4 202.8 51.1 215.4 50.8C228.0 50.5 240.7 50.3 253.4 50.1C266.1 49.9 278.8 49.6 291.5 49.5C304.3 49.3 317.1 49.4 329.9 49.3C342.6 49.1 355.3 48.9 368.1 48.8C380.8 48.7 393.6 48.5 406.4 48.5C419.1 48.4 431.9 48.5 444.7 48.6C457.5 48.6 470.3 48.6 483.1 48.8C495.8 48.9 508.4 49.3 521.1 49.5C533.8 49.7 546.7 49.7 559.3 50.0C572.0 50.2 584.5 50.6 597.0 51.0C609.5 51.4 621.7 52.0 634.2 52.4C646.6 52.8 659.3 53.2 671.9 53.2C684.5 53.3 698.4 53.2 709.9 52.6C721.4 52.0 733.1 50.9 741.0 49.5C749.0 48.2 753.9 46.3 757.5 44.6C761.2 42.8 761.4 40.9 763.0 39.0C764.7 37.2 765.3 35.3 767.2 33.5C769.2 31.6 771.0 29.8 774.8 28.0C778.6 26.2 781.8 24.2 789.8 22.9C797.8 21.6 810.8 20.7 822.6 20.2C834.4 19.6 848.7 19.5 860.6 19.9C872.5 20.3 883.7 21.5 893.8 22.6C903.9 23.7 912.5 25.1 921.3 26.5C930.1 27.8 938.9 29.2 946.7 30.6C954.4 32.1 960.4 33.8 967.6 35.3C974.8 36.9 982.8 38.3 990.0 39.9C997.2 41.4 1004.2 43.0 1010.9 44.6C1017.6 46.2 1022.9 47.9 1030.0 49.4C1037.0 51.0 1044.3 52.6 1053.2 53.9C1062.2 55.2 1072.4 56.5 1083.6 57.3C1094.7 58.0 1108.6 58.7 1120.2 58.5C1131.9 58.2 1145.0 57.1 1153.4 55.8C1161.9 54.6 1166.1 52.6 1170.9 50.9C1175.7 49.2 1178.4 47.3 1182.1 45.6C1185.8 43.8 1189.6 42.0 1193.1 40.2C1196.6 38.4 1199.9 36.6 1203.2 34.8C1206.5 33.0 1209.6 31.2 1213.1 29.4C1216.6 27.6 1220.4 25.8 1224.2 24.1C1228.0 22.3 1232.1 20.5 1235.9 18.7C1239.7 16.9 1241.5 15.0 1247.0 13.4C1252.5 11.7 1259.0 9.8 1268.7 8.9C1278.5 8.0 1294.0 7.7 1305.7 8.0C1317.4 8.3 1328.9 9.6 1338.9 10.7C1349.0 11.8 1357.6 13.2 1365.9 14.6C1374.3 16.0 1382.1 17.5 1389.0 19.1C1395.9 20.7 1401.9 22.3 1407.5 24.0C1413.1 25.7 1418.2 27.4 1422.7 29.1C1427.2 30.9 1431.7 32.6 1434.5 34.4C1437.3 36.3 1438.7 38.1 1439.7 40.0C1440.6 41.8 1439.9 44.6 1440.0 45.6 L1440 0 L0 0 Z"/></svg>
+<p class="pst__type" aria-hidden="true"><span>Your wave,</span><span>your way.</span></p>
+<div class="pst__obj pst__obj--trio">
+<img class="cut d1" src="img/cut-disc-blue.webp" alt="A clear cup seen from above: a sea-blue drink with ice and fresh mint" width="315" height="319" loading="lazy">
+<img class="cut d2" src="img/cut-disc-pink.webp" alt="A clear cup seen from above: a pink iced drink with fruit ice cubes" width="301" height="303" loading="lazy">
+<img class="cut d3" src="img/cut-disc-berry.webp" alt="A clear cup seen from above: a deep berry drink" width="291" height="289" loading="lazy">
 </div>
+<div class="pst__cap">
+<h2 id="h-cups"><span class="sr">Your wave, your way. </span>Blended or iced?</h2>
+<p class="lead">Hey! Let us know.</p>
 <ul class="faves">
-<li><svg class="star" aria-hidden="true" focusable="false"><use href="#star"/></svg>Spanish Latté</li>
-<li><svg class="star" aria-hidden="true" focusable="false"><use href="#star"/></svg>Salted Caramel Latté</li>
+<li><svg class="star" aria-hidden="true" focusable="false"><use href="#star"/></svg>Spanish Latt&eacute;</li>
+<li><svg class="star" aria-hidden="true" focusable="false"><use href="#star"/></svg>Salted Caramel Latt&eacute;</li>
 <li><svg class="star" aria-hidden="true" focusable="false"><use href="#star"/></svg>Strawberry Matcha</li>
 </ul>
 <p class="faves-note">Three of the starred ones on our menu.</p>
 </div>
 </section>
 
-<section class="bites" id="bites">
-<svg class="seam" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0.0 62.0C5.5 61.5 21.7 60.0 33.1 59.2C44.4 58.3 56.3 57.6 68.1 56.9C79.9 56.2 91.9 55.5 104.0 54.9C116.0 54.3 128.2 53.7 140.5 53.2C152.8 52.7 165.2 52.2 177.7 51.8C190.2 51.4 202.8 51.1 215.4 50.8C228.0 50.5 240.7 50.3 253.4 50.1C266.1 49.9 278.8 49.6 291.5 49.5C304.3 49.3 317.1 49.4 329.9 49.3C342.6 49.1 355.3 48.9 368.1 48.8C380.8 48.7 393.6 48.5 406.4 48.5C419.1 48.4 431.9 48.5 444.7 48.6C457.5 48.6 470.3 48.6 483.1 48.8C495.8 48.9 508.4 49.3 521.1 49.5C533.8 49.7 546.7 49.7 559.3 50.0C572.0 50.2 584.5 50.6 597.0 51.0C609.5 51.4 621.7 52.0 634.2 52.4C646.6 52.8 659.3 53.2 671.9 53.2C684.5 53.3 698.4 53.2 709.9 52.6C721.4 52.0 733.1 50.9 741.0 49.5C749.0 48.2 753.9 46.3 757.5 44.6C761.2 42.8 761.4 40.9 763.0 39.0C764.7 37.2 765.3 35.3 767.2 33.5C769.2 31.6 771.0 29.8 774.8 28.0C778.6 26.2 781.8 24.2 789.8 22.9C797.8 21.6 810.8 20.7 822.6 20.2C834.4 19.6 848.7 19.5 860.6 19.9C872.5 20.3 883.7 21.5 893.8 22.6C903.9 23.7 912.5 25.1 921.3 26.5C930.1 27.8 938.9 29.2 946.7 30.6C954.4 32.1 960.4 33.8 967.6 35.3C974.8 36.9 982.8 38.3 990.0 39.9C997.2 41.4 1004.2 43.0 1010.9 44.6C1017.6 46.2 1022.9 47.9 1030.0 49.4C1037.0 51.0 1044.3 52.6 1053.2 53.9C1062.2 55.2 1072.4 56.5 1083.6 57.3C1094.7 58.0 1108.6 58.7 1120.2 58.5C1131.9 58.2 1145.0 57.1 1153.4 55.8C1161.9 54.6 1166.1 52.6 1170.9 50.9C1175.7 49.2 1178.4 47.3 1182.1 45.6C1185.8 43.8 1189.6 42.0 1193.1 40.2C1196.6 38.4 1199.9 36.6 1203.2 34.8C1206.5 33.0 1209.6 31.2 1213.1 29.4C1216.6 27.6 1220.4 25.8 1224.2 24.1C1228.0 22.3 1232.1 20.5 1235.9 18.7C1239.7 16.9 1241.5 15.0 1247.0 13.4C1252.5 11.7 1259.0 9.8 1268.7 8.9C1278.5 8.0 1294.0 7.7 1305.7 8.0C1317.4 8.3 1328.9 9.6 1338.9 10.7C1349.0 11.8 1357.6 13.2 1365.9 14.6C1374.3 16.0 1382.1 17.5 1389.0 19.1C1395.9 20.7 1401.9 22.3 1407.5 24.0C1413.1 25.7 1418.2 27.4 1422.7 29.1C1427.2 30.9 1431.7 32.6 1434.5 34.4C1437.3 36.3 1438.7 38.1 1439.7 40.0C1440.6 41.8 1439.9 44.6 1440.0 45.6 L1440 80 L0 80 Z"/></svg>
-<div class="wrap">
-<h2><span class="swipe swipe--cream">Bites worth slowing down for.</span></h2>
-<div class="gal">
-<figure class="g13"><div class="frame"><img src="img/food-halloumi.webp" alt="Halloumi ciabatta with wedges on a turquoise plate" width="1088" height="635" loading="lazy"></div><figcaption>Halloumi</figcaption></figure>
-<figure class="g17"><div class="frame"><img src="img/food-pastry.webp" alt="Almond-flaked pastries on a dark wood tray" width="720" height="600" loading="lazy"></div><figcaption>Ask what&rsquo;s bakin&rsquo;.</figcaption></figure>
-<figure class="g14"><div class="frame"><img src="img/food-eggs.webp" alt="Baked eggs with tomatoes, basil and chili in a cast-iron skillet" width="1080" height="695" loading="lazy"></div><figcaption>Up for some eggs? Served till 3 PM</figcaption></figure>
-<figure class="g10"><div class="frame"><img src="img/drink-hot-chocolate.webp" alt="Hot chocolate seen from above in a speckled green-rimmed cup" width="520" height="520" loading="lazy"></div><figcaption>Hot chocolate season</figcaption></figure>
-<figure class="g11"><div class="frame"><img src="img/drink-filtered.webp" alt="Filtered coffee dripping through a paper filter into a glass carafe" width="900" height="556" loading="lazy"></div><figcaption>Filtered Coffee, new</figcaption></figure>
-<figure class="g15"><div class="frame"><img src="img/food-toast.webp" alt="Toast topped with crispy shoestring potatoes and feta, with wedges and a dip" width="908" height="629" loading="lazy"></div></figure>
-<figure class="g16"><div class="frame"><img src="img/food-mushroom.webp" alt="Scrambled egg and mushroom toast with salad on a mint plate" width="578" height="1344" loading="lazy"></div></figure>
+<section class="pst pst--eggs" id="bites" aria-labelledby="h-bites">
+<div class="pst__cap pst__cap--top">
+<h2 id="h-bites">Bites worth slowing down for.</h2>
+<p>Up for some eggs? Served till 3 PM. Ask what&rsquo;s bakin&rsquo;.</p>
+<a class="btn btn-ink" href="menu.html#croissants">Browse every bite</a>
 </div>
-<div class="bites-cta"><a class="btn btn-ink" href="menu.html#croissants">Browse every bite</a></div>
-</div>
+<p class="pst__type" aria-hidden="true"><span>Eggs?</span></p>
+<div class="pst__obj pst__obj--foot"><img class="cut" src="img/cut-skillet.webp" alt="A cast-iron skillet of baked eggs with tomatoes, basil and chili" width="995" height="695" loading="lazy"></div>
 </section>
 
 <section class="visit dark" id="visit">
@@ -149,7 +147,8 @@
 </div>
 </footer>
 <nav class="dock" aria-label="Quick links"><a href="menu.html"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 14c.83.642 2.077 1.017 3.5 1c1.423.017 2.67-.358 3.5-1c.83-.642 2.077-1.017 3.5-1c1.423-.017 2.67.358 3.5 1"/><path d="M8 3a2.4 2.4 0 0 0-1 2a2.4 2.4 0 0 0 1 2"/><path d="M12 3a2.4 2.4 0 0 0-1 2a2.4 2.4 0 0 0 1 2"/><path d="M3 10h14v5a6 6 0 0 1-6 6h-2a6 6 0 0 1-6-6v-5z"/><path d="M16.746 16.726a3 3 0 1 0 .252-5.555"/></svg>Menu</a><a href="https://www.google.com/maps/search/?api=1&query=Coffee+Waves+El+Patio+Oro+New+Cairo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0-6 0"/><path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1-2.827 0l-4.244-4.243a8 8 0 1 1 11.314 0z"/></svg>Directions</a><a href="https://ig.me/m/_coffeewaves" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 20l1.3-3.9c-2.324-3.437-1.426-7.872 2.1-10.374c3.526-2.501 8.59-2.296 11.845.48c3.255 2.777 3.695 7.266 1.029 10.501c-2.666 3.235-7.615 4.215-11.574 2.293l-4.7 1"/></svg>Message</a></nav>
-<script src="app.js?v=1" defer></script>
-<script src="motion.js?v=1" defer></script>
+<script src="app.js?v=2" defer></script>
+<script src="motion.js?v=2" defer></script>
+<script src="poster.js?v=2" defer></script>
 </body>
 </html>
